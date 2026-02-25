@@ -36,17 +36,16 @@ Dataset ini mencakup berbagai fitur perilaku pelanggan, antara lain:
 
 ## Data Preprocessing
 Tahapan yang dilakukan untuk memastikan kualitas data:
-1. **Handling Missing Values:** Perbandingan antara *Robust Imputer* vs *KNN Imputer*.
+1. **Handling Missing Values:** Perbandingan antara *Iterative* , *Robust Imputer* vs *KNN Imputer*.
 2. **Encoding:** Transformasi variabel kategorikal.
 3. **Feature Scaling:** Standardisasi nilai fitur.
-4. **Handling Class Imbalance:** Implementasi SMOTE, *Random Over Sampling*, dan *Random Under Sampling*.
+4. **Handling Class Imbalance:** Implementasi SMOTE.
 5. **Train-Test Split:** Pemisahan data latih dan data uji.
 
 ---
 
 ## Modeling & Evaluation
 Beberapa model klasifikasi yang diuji:
-* Logistic Regression
 * Random Forest
 * Gradient Boosting / XGBoost
 * Ensemble Methods
